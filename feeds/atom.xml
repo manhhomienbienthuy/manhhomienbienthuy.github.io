@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>manhhomienbienthuy</title><link href="https://manhhomienbienthuy.github.io/" rel="alternate"/><link href="https://manhhomienbienthuy.github.io/feeds/atom.xml" rel="self"/><id>https://manhhomienbienthuy.github.io/</id><updated>2026-11-26T03:31:41+00:00</updated><subtitle>Đây là thế giới của manhhomienbienthuy (naa). Chào mừng đến với thế giới của tôi!</subtitle><entry><title>Segment Tree: Cấu trúc dữ liệu khiến tôi mất rất lâu mới dám học</title><link href="https://manhhomienbienthuy.github.io/2026/11/20/segment-tree-cau-truc-du-lieu-khien-toi-mat-rat-lau-moi-dam-hoc.html" rel="alternate"/><published>2026-11-20T19:43:25+09:00</published><updated>2026-11-24T03:15:49+00:00</updated><author><name>manhhomienbienthuy</name></author><id>tag:manhhomienbienthuy.github.io,2026-11-20:/2026/11/20/segment-tree-cau-truc-du-lieu-khien-toi-mat-rat-lau-moi-dam-hoc.html</id><summary type="html">Nếu phải chọn một cấu trúc dữ liệu khiến tôi trì hoãn việc học lâu nhất trong những năm làm quen với competitive programming, có lẽ tôi sẽ chọn Segment Tree. Tôi đã nghe nhắc đến nó không biết bao nhiêu lần trong editorial, trong các buổi thảo luận thuật […]</summary><content type="html">&lt;p&gt;Nếu phải chọn một cấu trúc dữ liệu khiến tôi trì hoãn việc học lâu
+<feed xmlns="http://www.w3.org/2005/Atom"><title>manhhomienbienthuy</title><link href="https://manhhomienbienthuy.github.io/" rel="alternate"/><link href="https://manhhomienbienthuy.github.io/feeds/atom.xml" rel="self"/><id>https://manhhomienbienthuy.github.io/</id><updated>2026-12-18T00:27:06+00:00</updated><subtitle>Đây là thế giới của manhhomienbienthuy (naa). Chào mừng đến với thế giới của tôi!</subtitle><entry><title>Segment Tree: Cấu trúc dữ liệu khiến tôi mất rất lâu mới dám học</title><link href="https://manhhomienbienthuy.github.io/2026/11/20/segment-tree-cau-truc-du-lieu-khien-toi-mat-rat-lau-moi-dam-hoc.html" rel="alternate"/><published>2026-11-20T19:43:25+09:00</published><updated>2026-12-18T00:27:06+00:00</updated><author><name>manhhomienbienthuy</name></author><id>tag:manhhomienbienthuy.github.io,2026-11-20:/2026/11/20/segment-tree-cau-truc-du-lieu-khien-toi-mat-rat-lau-moi-dam-hoc.html</id><summary type="html">Nếu phải chọn một cấu trúc dữ liệu khiến tôi trì hoãn việc học lâu nhất trong những năm làm quen với competitive programming, có lẽ tôi sẽ chọn Segment Tree. Tôi đã nghe nhắc đến nó không biết bao nhiêu lần trong editorial, trong các buổi thảo luận thuật […]</summary><content type="html">&lt;p&gt;Nếu phải chọn một cấu trúc dữ liệu khiến tôi trì hoãn việc học lâu
 nhất trong những năm làm quen với competitive programming, có lẽ tôi
 sẽ chọn Segment Tree. Tôi đã nghe nhắc đến nó không biết bao nhiêu lần
 trong editorial, trong các buổi thảo luận thuật toán, hay trong những
@@ -10,6 +10,44 @@ xuống tìm hiểu một cách nghiêm túc, tôi mới nhận ra rằng Segmen
 không đáng sợ như mình từng nghĩ. Trong bài viết này, tôi muốn chia sẻ
 lại hành trình học Segment Tree của bản thân, từ những khó khăn ban
 đầu cho đến cách tôi dần hiểu được bản chất của cấu trúc dữ liệu này.&lt;/p&gt;
+&lt;div class="toc"&gt;&lt;span class="toctitle"&gt;Mục lục&lt;/span&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="#vi-sao-toi-can-hoc-segment-tree"&gt;Vì sao tôi cần học Segment Tree?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#prefix-sum-co-giai-quyet-uoc-van-e-khong"&gt;Prefix Sum có giải quyết được vấn đề không?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#segment-tree-la-gi"&gt;Segment Tree là gì?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#y-tuong-truc-quan-nhat-giup-toi-hieu-segment-tree"&gt;Ý tưởng trực quan nhất giúp tôi hiểu Segment Tree&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#vi-sao-truy-van-lai-nhanh"&gt;Vì sao truy vấn lại nhanh?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#segment-tree-khac-gi-so-voi-mang-thong-thuong"&gt;Segment Tree khác gì so với mảng thông thường?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#khi-nao-toi-bat-au-nghi-en-segment-tree"&gt;Khi nào tôi bắt đầu nghĩ đến Segment Tree?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#segment-tree-va-fenwick-tree"&gt;Segment Tree và Fenwick Tree&lt;/a&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="#khi-toi-chon-fenwick-tree"&gt;Khi tôi chọn Fenwick Tree&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#khi-toi-chon-segment-tree"&gt;Khi tôi chọn Segment Tree&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href="#o-phuc-tap-va-bo-nho"&gt;Độ phức tạp và bộ nhớ&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#cai-at-segment-tree-co-ban"&gt;Cài đặt Segment Tree cơ bản&lt;/a&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="#khai-bao"&gt;Khai báo&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#build"&gt;Build&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#query"&gt;Query&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#update"&gt;Update&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href="#mot-vai-bai-toan-kinh-ien"&gt;Một vài bài toán kinh điển&lt;/a&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="#range-sum-query"&gt;Range Sum Query&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#range-maximum-query"&gt;Range Maximum Query&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#dynamic-range-minimum-query-cses"&gt;Dynamic Range Minimum Query (CSES)&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href="#nhung-loi-toi-tung-gap-khi-hoc-segment-tree"&gt;Những lỗi tôi từng gặp khi học Segment Tree&lt;/a&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="#khai-bao-sai-kich-thuoc-cay"&gt;Khai báo sai kích thước cây&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#quen-cap-nhat-node-cha"&gt;Quên cập nhật node cha&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#sai-ieu-kien-giao-nhau"&gt;Sai điều kiện giao nhau&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#nham-lan-giua-chi-so-0-based-va-1-based"&gt;Nhầm lẫn giữa chỉ số 0-based và 1-based&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href="#ieu-toi-rut-ra-sau-khi-hoc-segment-tree"&gt;Điều tôi rút ra sau khi học Segment Tree&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#ket-luan"&gt;Kết luận&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
 &lt;h2 id="vi-sao-toi-can-hoc-segment-tree"&gt;&lt;a class="headerlink" href="#vi-sao-toi-can-hoc-segment-tree" title="Permanent link"&gt;
 &lt;svg fill="none" height="16" stroke="currentColor" viewbox="0 0 24 24" width="16" xmlns="http://www.w3.org/2000/svg"&gt;
 &lt;path d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"&gt;&lt;/path&gt;
