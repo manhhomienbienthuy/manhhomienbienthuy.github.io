@@ -1,5 +1,529 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>manhhomienbienthuy</title><link href="https://manhhomienbienthuy.github.io/" rel="alternate"/><link href="https://manhhomienbienthuy.github.io/feeds/atom.xml" rel="self"/><id>https://manhhomienbienthuy.github.io/</id><updated>2026-12-18T00:27:06+00:00</updated><subtitle>Đây là thế giới của manhhomienbienthuy (naa). Chào mừng đến với thế giới của tôi!</subtitle><entry><title>Segment Tree: Cấu trúc dữ liệu khiến tôi mất rất lâu mới dám học</title><link href="https://manhhomienbienthuy.github.io/2026/11/20/segment-tree-cau-truc-du-lieu-khien-toi-mat-rat-lau-moi-dam-hoc.html" rel="alternate"/><published>2026-11-20T19:43:25+09:00</published><updated>2026-12-18T00:27:06+00:00</updated><author><name>manhhomienbienthuy</name></author><id>tag:manhhomienbienthuy.github.io,2026-11-20:/2026/11/20/segment-tree-cau-truc-du-lieu-khien-toi-mat-rat-lau-moi-dam-hoc.html</id><summary type="html">Nếu phải chọn một cấu trúc dữ liệu khiến tôi trì hoãn việc học lâu nhất trong những năm làm quen với competitive programming, có lẽ tôi sẽ chọn Segment Tree. Tôi đã nghe nhắc đến nó không biết bao nhiêu lần trong editorial, trong các buổi thảo luận thuật […]</summary><content type="html">&lt;p&gt;Nếu phải chọn một cấu trúc dữ liệu khiến tôi trì hoãn việc học lâu
+<feed xmlns="http://www.w3.org/2005/Atom"><title>manhhomienbienthuy</title><link href="https://manhhomienbienthuy.github.io/" rel="alternate"/><link href="https://manhhomienbienthuy.github.io/feeds/atom.xml" rel="self"/><id>https://manhhomienbienthuy.github.io/</id><updated>2026-12-31T01:22:17+00:00</updated><subtitle>Đây là thế giới của manhhomienbienthuy (naa). Chào mừng đến với thế giới của tôi!</subtitle><entry><title>Năm 2026 nhìn lại</title><link href="https://manhhomienbienthuy.github.io/2026/12/31/nam-2026-nhin-lai.html" rel="alternate"/><published>2026-12-31T10:22:17+09:00</published><updated>2026-12-31T01:22:17+00:00</updated><author><name>manhhomienbienthuy</name></author><id>tag:manhhomienbienthuy.github.io,2026-12-31:/2026/12/31/nam-2026-nhin-lai.html</id><summary type="html">Lại một năm nữa sắp kết thúc. Cảm giác như mới hôm nào tôi còn ngồi viết những dòng tổng kết năm 2025, vậy mà giờ đây đã chuẩn bị bước sang năm mới. Thời gian trôi nhanh đến mức đôi khi tôi không kịp nhận ra mình đã trải […]</summary><content type="html">&lt;p&gt;Lại một năm nữa sắp kết thúc. Cảm giác như mới hôm nào tôi còn ngồi
+viết những dòng tổng kết năm 2025, vậy mà giờ đây đã chuẩn bị bước
+sang năm mới. Thời gian trôi nhanh đến mức đôi khi tôi không kịp nhận
+ra mình đã trải qua những gì. Chỉ khi ngồi xuống, cố gắng nhớ lại từng
+sự kiện, từng quyết định và từng cảm xúc trong suốt một năm qua, tôi
+mới nhận ra rằng đã có quá nhiều chuyện xảy ra. Có những chuyện vui,
+những điều đáng tự hào, nhưng cũng không ít thất vọng, lo lắng và
+những câu hỏi mà đến tận bây giờ tôi vẫn chưa tìm được lời giải đáp.&lt;/p&gt;
+&lt;p&gt;Trong bài viết năm ngoái, tôi đã gọi năm 2025 là một năm “chuyển
+mình”. Khi ấy, tôi vừa chuyển từ công việc lập trình quen thuộc sang
+lĩnh vực AI, một quyết định mang đến nhiều trải nghiệm mới nhưng cũng
+khiến tôi phải đánh đổi không ít thứ. Thu nhập giảm, tương lai nghề
+nghiệp trở nên mơ hồ, trong khi trách nhiệm với gia đình ngày càng
+lớn. Tôi đã kết thúc bài viết bằng hy vọng rằng năm 2026 sẽ là một năm
+mà bản thân có thể chủ động hơn, phát triển tốt hơn và từng bước tìm
+lại sự ổn định.&lt;/p&gt;
+&lt;p&gt;Một năm đã trôi qua. Nhìn lại những điều mình từng viết, tôi không
+chắc có thể nói rằng mọi thứ đã tốt đẹp hơn. Có những vấn đề đã được
+giải quyết, có những điều tôi hiểu rõ hơn, nhưng cũng có những nỗi lo
+vẫn còn nguyên đó. Có lẽ điều khác biệt lớn nhất là tôi đã không còn
+đứng yên và tự hỏi mình nên làm gì. Tôi đã thực sự bắt đầu hành động,
+thử sức với những cơ hội mới, đối diện với những điểm yếu của bản thân
+và dần hiểu rõ hơn điều mình thực sự mong muốn.&lt;/p&gt;
+&lt;div class="toc"&gt;&lt;span class="toctitle"&gt;Mục lục&lt;/span&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="#mot-nam-voi-ai-va-nhung-bat-on-trong-cong-viec"&gt;Một năm với AI và những bất ổn trong công việc&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#lai-bat-au-nghi-en-chuyen-chuyen-viec"&gt;Lại bắt đầu nghĩ đến chuyện chuyển việc&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#khi-ai-thay-oi-ca-cach-chung-ta-nhin-nhan-nghe-lap-trinh"&gt;Khi AI thay đổi cả cách chúng ta nhìn nhận nghề lập trình&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#con-gai-va-nhung-niem-vui-trong-cuoc-song-gia-inh"&gt;Con gái và những niềm vui trong cuộc sống gia đình&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#nhung-chuyen-i-va-mot-mua-he-ang-nho"&gt;Những chuyến đi và một mùa hè đáng nhớ&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#gap-lai-nhung-nguoi-ban-cu"&gt;Gặp lại những người bạn cũ&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#nhung-nam-thang-a-qua"&gt;Những năm tháng đã qua&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#nhung-ieu-con-dang-do"&gt;Những điều còn dang dở&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#buoc-sang-nam-2027"&gt;Bước sang năm 2027&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;h2 id="mot-nam-voi-ai-va-nhung-bat-on-trong-cong-viec"&gt;&lt;a class="headerlink" href="#mot-nam-voi-ai-va-nhung-bat-on-trong-cong-viec" title="Permanent link"&gt;
+&lt;svg fill="none" height="16" stroke="currentColor" viewbox="0 0 24 24" width="16" xmlns="http://www.w3.org/2000/svg"&gt;
+&lt;path d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"&gt;&lt;/path&gt;
+&lt;/svg&gt;
+&lt;/a&gt;Một năm với AI và những bất ổn trong công việc&lt;/h2&gt;
+&lt;p&gt;Nếu như năm 2025 là thời điểm tôi bắt đầu chuyển sang lĩnh vực AI, thì
+năm 2026 là năm tôi có cơ hội tiếp tục đi sâu hơn vào lĩnh vực này.
+Công việc của tôi không còn chỉ xoay quanh việc thiết kế prompt hay
+tương tác với các mô hình ngôn ngữ, mà còn liên quan đến việc phát
+triển những hệ thống phần mềm ứng dụng AI vào thực tế. Đây là một trải
+nghiệm thú vị, giúp tôi tiếp cận với những công nghệ mới và nhìn nhận
+lại cách làm việc của một lập trình viên trong thời đại AI.&lt;/p&gt;
+&lt;p&gt;Sự phát triển nhanh chóng của AI cũng khiến cách chúng tôi phát triển
+phần mềm thay đổi đáng kể. Những công cụ như Claude Code ngày càng
+được sử dụng nhiều hơn, hỗ trợ từ việc viết code, kiểm tra lỗi đến
+giải quyết những vấn đề kỹ thuật. Có những công việc trước đây mất khá
+nhiều thời gian, giờ có thể hoàn thành nhanh hơn rất nhiều. Tuy nhiên,
+việc sử dụng AI hiệu quả cũng đòi hỏi những kỹ năng mới, đặc biệt là
+khả năng hiểu rõ vấn đề, đưa ra yêu cầu chính xác và đánh giá kết quả
+mà AI tạo ra.&lt;/p&gt;
+&lt;p&gt;Dù có thêm nhiều trải nghiệm mới, công việc trong năm nay lại không
+thực sự ổn định. Có những thời điểm tôi được tham gia dự án, nhưng
+cũng có những khoảng thời gian không có dự án phù hợp. Khi một dự án
+kết thúc, tôi lại phải chờ đợi hoặc tìm kiếm cơ hội tiếp theo, làm
+quen với khách hàng mới, môi trường mới và những yêu cầu mới. Việc
+liên tục thay đổi như vậy khiến tôi khó có thể tập trung phát triển
+lâu dài trong một lĩnh vực hay một sản phẩm cụ thể. Thu nhập cũng bị
+ảnh hưởng trong những khoảng thời gian không có dự án, khiến những lo
+lắng từ năm trước vẫn chưa thực sự được giải quyết.&lt;/p&gt;
+&lt;p&gt;Trong những cuộc trao đổi với cấp quản lý, tôi thường xuyên được nhắc
+nhở rằng cần phải tìm cách gây ấn tượng với khách hàng, thể hiện năng
+lực vượt trên cả kỳ vọng của họ và tạo được thiện cảm để có thể tiếp
+tục tham gia dự án. Tôi hiểu rằng trong môi trường làm việc với khách
+hàng, năng lực kỹ thuật thôi đôi khi là chưa đủ. Việc giao tiếp tốt,
+xây dựng lòng tin và khiến khách hàng hài lòng cũng là những yếu tố
+quan trọng. Tuy nhiên, việc phải liên tục chứng minh bản thân để duy
+trì công việc, rồi lại bắt đầu quá trình ấy khi chuyển sang một dự án
+khác, thực sự khiến tôi cảm thấy mệt mỏi.&lt;/p&gt;
+&lt;p&gt;Gần đây, tôi đã được tham gia một dự án mới. Nếu như trước kia, mỗi
+lần bắt đầu một dự án thường mang đến cho tôi cảm giác hào hứng, mong
+chờ những thử thách và cơ hội học hỏi mới, thì lần này cảm giác ấy
+không còn rõ ràng như trước. Khách hàng hiện mới chỉ ký hợp đồng trong
+6 tháng, và việc có tiếp tục sau đó hay không còn phụ thuộc vào kết
+quả làm việc của chúng tôi cũng như đánh giá từ phía khách hàng. Điều
+đó có nghĩa là dù đã có công việc để làm, tôi vẫn không biết sau nửa
+năm nữa mình sẽ ở đâu, có tiếp tục với dự án hiện tại hay lại phải bắt
+đầu tìm kiếm một dự án khác.&lt;/p&gt;
+&lt;p&gt;Tôi không cho rằng việc khách hàng đánh giá năng lực và quyết định có
+tiếp tục hợp đồng hay không là điều bất hợp lý. Nhưng sau nhiều năm
+làm việc, tôi bắt đầu cảm thấy mệt mỏi với sự thiếu chắc chắn ấy. Tôi
+luôn cố gắng hoàn thành tốt công việc được giao, chủ động giải quyết
+các vấn đề kỹ thuật và hỗ trợ những người làm việc cùng mình. Tuy
+nhiên, tôi cũng mong muốn những nỗ lực đó có thể được tích lũy trong
+một quá trình phát triển lâu dài, thay vì mỗi lần thay đổi dự án lại
+phải bắt đầu xây dựng sự tin tưởng từ đầu.&lt;/p&gt;
+&lt;p&gt;Những trải nghiệm ấy khiến tôi suy nghĩ nhiều hơn về môi trường làm
+việc mà mình thực sự mong muốn. Tôi vẫn thích lập trình, vẫn muốn tiếp
+tục học hỏi những công nghệ mới, kể cả AI. Nhưng tôi muốn được gắn bó
+lâu dài với một sản phẩm, có thời gian tìm hiểu sâu về hệ thống, cùng
+đồng nghiệp giải quyết những vấn đề phát sinh và nhìn thấy kết quả
+công việc của mình qua từng giai đoạn phát triển. Thay vì liên tục
+phải thích nghi với những khách hàng và dự án khác nhau, tôi muốn có
+một môi trường mà mình có thể tập trung nhiều hơn vào việc xây dựng và
+cải thiện sản phẩm.&lt;/p&gt;
+&lt;p&gt;Có lẽ chính những trải nghiệm trong năm nay đã khiến tôi nghiêm túc
+hơn với suy nghĩ tìm kiếm một môi trường làm việc mới. Không phải vì
+tôi không còn hứng thú với công việc hiện tại hay với AI, mà vì tôi
+bắt đầu cảm thấy cách làm việc này không còn thực sự phù hợp với những
+gì mình mong muốn trong giai đoạn tiếp theo của sự nghiệp.&lt;/p&gt;
+&lt;h2 id="lai-bat-au-nghi-en-chuyen-chuyen-viec"&gt;&lt;a class="headerlink" href="#lai-bat-au-nghi-en-chuyen-chuyen-viec" title="Permanent link"&gt;
+&lt;svg fill="none" height="16" stroke="currentColor" viewbox="0 0 24 24" width="16" xmlns="http://www.w3.org/2000/svg"&gt;
+&lt;path d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"&gt;&lt;/path&gt;
+&lt;/svg&gt;
+&lt;/a&gt;Lại bắt đầu nghĩ đến chuyện chuyển việc&lt;/h2&gt;
+&lt;p&gt;Sau hơn năm năm làm việc tại SHIFT, năm nay tôi bắt đầu nghiêm túc tìm
+kiếm những cơ hội việc làm mới. Thực ra, ý định chuyển việc đã xuất
+hiện từ năm ngoái, nhưng khi ấy tôi vẫn còn khá mông lung về hướng đi
+tiếp theo. Sau những trải nghiệm trong năm nay, tôi đã xác định rõ hơn
+điều mình mong muốn: một vị trí kỹ sư phần mềm tại công ty phát triển
+sản phẩm, nơi tôi có thể gắn bó lâu dài, trực tiếp tham gia phát triển
+và cải thiện sản phẩm, thay vì liên tục chuyển từ dự án này sang dự án
+khác.&lt;/p&gt;
+&lt;p&gt;Tôi bắt đầu liên hệ với các công ty tuyển dụng, tìm hiểu những vị trí
+phù hợp và tham gia một số buổi phỏng vấn. Sau nhiều năm không thực sự
+tham gia thị trường tuyển dụng, đây cũng là dịp để tôi nhìn lại bản
+thân và xem những kinh nghiệm mình tích lũy được đánh giá như thế nào.
+Tôi đã có khoảng 12 năm kinh nghiệm phát triển phần mềm, từng làm việc
+với nhiều ngôn ngữ lập trình, công nghệ và hệ thống khác nhau. Nhưng
+tôi nhanh chóng nhận ra rằng kinh nghiệm nhiều năm không đồng nghĩa
+với việc tìm được một công việc mới sẽ dễ dàng.&lt;/p&gt;
+&lt;p&gt;Thị trường tuyển dụng trong năm nay cũng không thực sự thuận lợi. Có
+những vị trí ban đầu tôi cảm thấy khá phù hợp, nhưng sau khi tìm hiểu
+kỹ lại nhận ra công việc không đúng với định hướng của mình. Có những
+công ty từ chối ngay từ vòng hồ sơ, có những nơi không phản hồi, và
+cũng có những buổi phỏng vấn kết thúc mà tôi biết mình đã không thể
+hiện tốt. Điều đó đôi khi khiến tôi không khỏi thất vọng, nhất là khi
+trước đây tôi từng khá tự tin vào kinh nghiệm và năng lực kỹ thuật của
+bản thân.&lt;/p&gt;
+&lt;p&gt;Một trong những khó khăn lớn nhất vẫn là khả năng giao tiếp. Tôi đã
+sống và làm việc tại Nhật nhiều năm, có thể trao đổi những vấn đề kỹ
+thuật với đồng nghiệp và khách hàng bằng tiếng Nhật. Tuy nhiên, khi
+bước vào phỏng vấn, đặc biệt là những câu hỏi về kinh nghiệm, cách
+giải quyết vấn đề hay những quyết định trong quá khứ, tôi lại gặp
+không ít khó khăn trong việc sắp xếp suy nghĩ và diễn đạt sao cho rõ
+ràng. Có những điều tôi hiểu rất rõ, nhưng khi phải vừa suy nghĩ, vừa
+lựa chọn cách diễn đạt bằng một ngôn ngữ khác, câu trả lời lại không
+được mạch lạc như mong muốn.&lt;/p&gt;
+&lt;p&gt;Tôi cũng nhận ra sự khác biệt khá lớn giữa việc trao đổi với những
+người có chuyên môn kỹ thuật và những người làm về kinh doanh hoặc
+quản lý. Khi nói chuyện với các kỹ sư, tôi thường cảm thấy thoải mái
+hơn vì có thể đi thẳng vào vấn đề, giải thích bằng những khái niệm và
+kinh nghiệm quen thuộc. Nhưng khi cần trình bày cùng một vấn đề cho
+những người không có nền tảng kỹ thuật, tôi đôi khi gặp khó khăn trong
+việc lựa chọn thông tin và giải thích sao cho dễ hiểu. Đây cũng là một
+trong những điểm tôi nhận được phản hồi sau một số buổi phỏng vấn.&lt;/p&gt;
+&lt;p&gt;Những trải nghiệm ấy khiến tôi phải nhìn nhận lại cách mình thể hiện
+năng lực. Trước đây, tôi thường nghĩ rằng chỉ cần làm tốt công việc,
+có kinh nghiệm thực tế và giải quyết được những vấn đề khó là đủ.
+Nhưng trong quá trình tuyển dụng, nhà tuyển dụng không thể trực tiếp
+nhìn thấy những gì tôi đã làm. Họ chỉ có thể đánh giá thông qua hồ sơ,
+những câu trả lời và cách tôi trình bày kinh nghiệm của mình trong một
+khoảng thời gian khá ngắn. Có năng lực và thể hiện được năng lực ấy
+trước người khác hóa ra là hai chuyện khác nhau.&lt;/p&gt;
+&lt;p&gt;Dù vậy, tôi cũng không muốn vì những lần bị từ chối mà vội vàng kết
+luận rằng bản thân không đủ năng lực. Mỗi công ty có những yêu cầu và
+kỳ vọng khác nhau, và không phải vị trí nào cũng phù hợp với kinh
+nghiệm hay tính cách của mình. Có những công việc đòi hỏi khả năng tư
+vấn, thương lượng với khách hàng hoặc quản lý những vấn đề kinh doanh
+phức tạp, trong khi thế mạnh của tôi vẫn nằm ở việc phát triển phần
+mềm và giải quyết các vấn đề kỹ thuật. Tôi nghĩ điều quan trọng không
+phải là cố gắng trở thành người phù hợp với mọi vị trí, mà là hiểu rõ
+thế mạnh, điểm yếu của mình và tìm một môi trường có thể phát huy tốt
+những kinh nghiệm đã tích lũy.&lt;/p&gt;
+&lt;p&gt;Đến cuối năm, hành trình tìm việc vẫn chưa có kết quả rõ ràng. Tôi đã
+trải qua một số buổi phỏng vấn, nhận được cả những phản hồi tích cực
+lẫn những lời từ chối, và vẫn còn một vài cơ hội đang tiếp tục. Việc
+vừa làm công việc hiện tại, vừa tìm hiểu các công ty, chuẩn bị hồ sơ
+và phỏng vấn thực sự tiêu tốn khá nhiều thời gian và năng lượng. Có
+những lúc tôi cảm thấy mệt mỏi, thậm chí tự hỏi liệu việc chuyển việc
+ở thời điểm này có thực sự là một lựa chọn đúng đắn hay không.&lt;/p&gt;
+&lt;p&gt;Tuy nhiên, tôi cũng không muốn vội vàng chuyển sang một công ty khác
+chỉ để thoát khỏi tình trạng hiện tại. Sau nhiều năm đi làm, tôi hiểu
+rằng mỗi môi trường đều có những khó khăn riêng. Một công việc mới có
+thể mang lại thu nhập tốt hơn, nhưng cũng có thể đi kèm với những áp
+lực khác, hoặc cuối cùng lại không phù hợp với điều mình mong muốn. Vì
+vậy, tôi vẫn muốn tiếp tục tìm kiếm một cách thận trọng, đồng thời cố
+gắng hoàn thành tốt công việc hiện tại.&lt;/p&gt;
+&lt;p&gt;Không biết năm tới hành trình này sẽ đi đến đâu. Có thể tôi sẽ tìm
+được một nơi phù hợp, cũng có thể mọi thứ sẽ tiếp tục kéo dài thêm một
+thời gian nữa. Nhưng ít nhất, sau những trải nghiệm trong năm nay, tôi
+đã hiểu rõ hơn mình đang có những gì, còn thiếu những gì và thực sự
+muốn làm công việc như thế nào trong những năm tiếp theo.&lt;/p&gt;
+&lt;h2 id="khi-ai-thay-oi-ca-cach-chung-ta-nhin-nhan-nghe-lap-trinh"&gt;&lt;a class="headerlink" href="#khi-ai-thay-oi-ca-cach-chung-ta-nhin-nhan-nghe-lap-trinh" title="Permanent link"&gt;
+&lt;svg fill="none" height="16" stroke="currentColor" viewbox="0 0 24 24" width="16" xmlns="http://www.w3.org/2000/svg"&gt;
+&lt;path d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"&gt;&lt;/path&gt;
+&lt;/svg&gt;
+&lt;/a&gt;Khi AI thay đổi cả cách chúng ta nhìn nhận nghề lập trình&lt;/h2&gt;
+&lt;p&gt;Có lẽ chưa bao giờ tôi cảm nhận rõ sự thay đổi của ngành công nghệ như
+trong năm vừa qua.&lt;/p&gt;
+&lt;p&gt;Tôi bắt đầu học lập trình từ thời Internet còn chưa phát triển như bây
+giờ. Khi ấy, nguồn kiến thức chủ yếu đến từ sách và những tài liệu mà
+chúng tôi tìm kiếm, sưu tầm rồi chia sẻ cho nhau. Muốn tìm hiểu một
+ngôn ngữ lập trình hay một thuật toán mới, chúng tôi thường phải đọc
+sách, tự mày mò và thử nghiệm. Có những vấn đề mất rất nhiều thời gian
+mới tìm được lời giải, đơn giản vì không biết phải tìm câu trả lời ở
+đâu.&lt;/p&gt;
+&lt;p&gt;Sau này, khi Internet phát triển và trở nên phổ biến hơn, việc học lập
+trình cũng dần thay đổi. Chúng tôi bắt đầu biết đến những diễn đàn lập
+trình, những cộng đồng trực tuyến, rồi các trang hỏi đáp như Stack
+Overflow. Việc tìm kiếm tài liệu, trao đổi kiến thức và giải quyết
+những vấn đề kỹ thuật trở nên dễ dàng hơn rất nhiều. Thay vì chỉ dựa
+vào sách vở hay những người quen biết, chúng tôi có thể tiếp cận với
+kiến thức và kinh nghiệm của lập trình viên trên khắp thế giới.&lt;/p&gt;
+&lt;p&gt;Và giờ đây, AI lại đang tạo ra một sự thay đổi lớn hơn nữa. Chỉ cần mô
+tả vấn đề, chúng ta có thể nhận được một lời giải khá hoàn chỉnh trong
+vài giây. AI có thể viết code, giải thích thuật toán, tạo test case và
+thậm chí tự kiểm tra, sửa chữa những lỗi mà nó tạo ra. Những việc
+trước đây đòi hỏi khá nhiều công sức giờ trở nên dễ tiếp cận hơn bao
+giờ hết.&lt;/p&gt;
+&lt;p&gt;Tôi không phủ nhận những lợi ích mà AI mang lại. Chính bản thân tôi
+cũng đang sử dụng nó hàng ngày và hiểu rất rõ nó có thể giúp công việc
+hiệu quả hơn như thế nào. Nhưng đôi khi, tôi vẫn tự hỏi rằng nghề lập
+trình sẽ thay đổi đến đâu trong những năm tới.&lt;/p&gt;
+&lt;p&gt;Nếu việc viết code ngày càng được tự động hóa, điều gì sẽ tạo nên sự
+khác biệt giữa một lập trình viên có nhiều kinh nghiệm và một người
+mới bắt đầu? Những kiến thức mà chúng tôi đã mất hàng năm trời để tích
+lũy liệu còn giữ được giá trị như trước? Và khi AI tiếp tục tiến bộ,
+liệu những công việc mà tôi đang làm hôm nay có còn tồn tại dưới hình
+thức tương tự trong năm hay mười năm nữa?&lt;/p&gt;
+&lt;p&gt;Tôi không có câu trả lời chắc chắn.&lt;/p&gt;
+&lt;p&gt;Có một thời gian, tôi từng lo lắng rằng mình có thể bị AI thay thế.
+Đến bây giờ, nỗi lo ấy chưa hoàn toàn biến mất, nhưng cách tôi nhìn
+nhận vấn đề đã khác. Tôi nghĩ rằng điều quan trọng không còn là cố
+gắng cạnh tranh với AI trong những công việc mà nó làm ngày càng tốt
+hơn, mà là hiểu cách sử dụng nó để giải quyết những vấn đề thực tế.&lt;/p&gt;
+&lt;p&gt;Tuy nhiên, tôi cũng không tin rằng chỉ cần biết sử dụng AI là đủ. Một
+hệ thống phần mềm không chỉ là tập hợp của những đoạn code. Nó còn có
+yêu cầu nghiệp vụ, dữ liệu, hiệu năng, bảo mật, chi phí vận hành, khả
+năng bảo trì và vô số quyết định phải đưa ra trong những điều kiện
+không bao giờ hoàn hảo. AI có thể đưa ra nhiều phương án, nhưng việc
+hiểu vấn đề thực sự nằm ở đâu, đánh giá những đánh đổi và chịu trách
+nhiệm về kết quả vẫn là những điều rất quan trọng.&lt;/p&gt;
+&lt;p&gt;Có lẽ trong tương lai, công việc của lập trình viên sẽ tiếp tục thay
+đổi. Tôi không biết mình sẽ còn viết code theo cách hiện tại trong bao
+lâu, nhưng tôi vẫn muốn tiếp tục học hỏi và thích nghi, thay vì chỉ
+đứng nhìn những thay đổi diễn ra.&lt;/p&gt;
+&lt;h2 id="con-gai-va-nhung-niem-vui-trong-cuoc-song-gia-inh"&gt;&lt;a class="headerlink" href="#con-gai-va-nhung-niem-vui-trong-cuoc-song-gia-inh" title="Permanent link"&gt;
+&lt;svg fill="none" height="16" stroke="currentColor" viewbox="0 0 24 24" width="16" xmlns="http://www.w3.org/2000/svg"&gt;
+&lt;path d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"&gt;&lt;/path&gt;
+&lt;/svg&gt;
+&lt;/a&gt;Con gái và những niềm vui trong cuộc sống gia đình&lt;/h2&gt;
+&lt;p&gt;Năm nay, con gái tôi đã lên lớp 3 tiểu học. Thời gian trôi thật nhanh,
+mới ngày nào con còn bỡ ngỡ bước vào trường học ở Nhật, vậy mà giờ đây
+đã là một cô bé có bạn bè, có những sở thích và cuộc sống riêng của
+mình. Điều khiến tôi vui nhất là con thích nghi rất tốt với môi trường
+học tập. Con có bạn thân ở trường, việc học không gặp vấn đề gì đáng
+kể. Ngoài chương trình ở trường, chúng tôi cũng cho con đi học thêm,
+và theo nhận xét của thầy cô, con học khá tốt. Thành thật mà nói, kết
+quả này còn vượt cả kỳ vọng của tôi.&lt;/p&gt;
+&lt;p&gt;Là một gia đình người nước ngoài sinh sống tại Nhật, tôi luôn có những
+lo lắng nhất định về việc học hành của con. Bản thân tôi có thể sử
+dụng tiếng Nhật trong công việc và cuộc sống hàng ngày, nhưng điều đó
+không có nghĩa là tôi có thể dạy con những môn học như tiếng Nhật hay
+địa lý Nhật Bản. Có những kiến thức mà ngay cả tôi cũng không biết,
+hoặc chưa từng được học. Vì vậy, tôi từng lo rằng con sẽ gặp nhiều khó
+khăn hơn các bạn người Nhật, nhất là khi chương trình học ngày càng
+phức tạp. Nhưng đến bây giờ, con vẫn theo kịp việc học, thậm chí còn
+được thầy cô đánh giá tốt. Điều đó khiến tôi vừa vui, vừa có chút ngạc
+nhiên. Có lẽ con đã thích nghi với cuộc sống ở Nhật tốt hơn tôi tưởng
+rất nhiều.&lt;/p&gt;
+&lt;p&gt;Con vẫn tiếp tục học piano, một sở thích đã gắn bó từ nhỏ. Trong năm
+nay, con tham gia một số cuộc thi, trong đó có PTNA và Burgmüller. Ở
+PTNA, con dừng lại tại vòng loại, còn tại Burgmüller, con đi được đến
+vòng chung kết nhưng không đạt được giải thưởng nổi bật. Nếu chỉ nhìn
+vào thành tích, có lẽ đây không phải là một năm đặc biệt thành công.
+Nhưng tôi nghĩ việc con tiếp tục luyện tập, bước lên sân khấu và tham
+gia những cuộc thi như vậy cũng đã là những trải nghiệm đáng quý. Tôi
+không biết sau này con có tiếp tục gắn bó với piano hay không, nhưng
+ít nhất ở thời điểm hiện tại, âm nhạc vẫn là một phần trong tuổi thơ
+của con.&lt;/p&gt;
+&lt;p&gt;Nhìn con lớn lên từng ngày, tôi cũng dần nhận ra rằng không phải điều
+gì cũng cần được đo bằng thành tích. Tất nhiên, là cha mẹ, ai cũng
+mong con học giỏi, đạt giải thưởng và có nhiều cơ hội tốt trong tương
+lai. Nhưng điều tôi thực sự mong muốn vẫn là con có thể lớn lên khỏe
+mạnh, vui vẻ, có bạn bè và có những kỷ niệm đẹp về tuổi thơ của mình.
+Những điều tưởng chừng rất bình thường ấy, đôi khi lại là những điều
+đáng trân trọng nhất.&lt;/p&gt;
+&lt;h2 id="nhung-chuyen-i-va-mot-mua-he-ang-nho"&gt;&lt;a class="headerlink" href="#nhung-chuyen-i-va-mot-mua-he-ang-nho" title="Permanent link"&gt;
+&lt;svg fill="none" height="16" stroke="currentColor" viewbox="0 0 24 24" width="16" xmlns="http://www.w3.org/2000/svg"&gt;
+&lt;path d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"&gt;&lt;/path&gt;
+&lt;/svg&gt;
+&lt;/a&gt;Những chuyến đi và một mùa hè đáng nhớ&lt;/h2&gt;
+&lt;p&gt;Mùa hè năm nay, gia đình tôi có một chuyến đi biển Onjuku ở tỉnh
+Chiba. Đó là một chuyến đi rất vui, một trong những kỷ niệm đẹp của cả
+gia đình trong năm. Từ khi có ô tô, việc đi chơi xa trở nên thuận tiện
+hơn rất nhiều. Chúng tôi có thể chủ động về thời gian, mang theo những
+thứ cần thiết và không phải quá lo lắng về việc di chuyển bằng phương
+tiện công cộng. Những chuyến đi như vậy không nhất thiết phải đến
+những nơi nổi tiếng hay có lịch trình đặc biệt. Đôi khi chỉ cần được
+tạm rời xa công việc, cùng nhau đi đến một nơi khác, tận hưởng không
+khí biển và dành thời gian cho gia đình cũng đã đủ vui rồi.&lt;/p&gt;
+&lt;p&gt;Tuy nhiên, có một điều khiến tôi khá tiếc nuối là đã hai năm rồi gia
+đình chưa về Việt Nam. Giá vé máy bay trong thời gian gần đây khá đắt,
+và với những khoản chi tiêu hiện tại, việc sắp xếp một chuyến về nước
+cho cả gia đình không còn đơn giản như trước. Sống ở Nhật lâu năm,
+cuộc sống ở đây đã dần trở nên quen thuộc, nhưng Việt Nam vẫn là quê
+hương, nơi có người thân, bạn bè và rất nhiều kỷ niệm. Hai năm có thể
+không phải là khoảng thời gian quá dài, nhưng khi nghĩ đến việc thời
+gian cứ thế trôi qua, tôi vẫn cảm thấy có chút tiếc nuối. Hy vọng năm
+tới chúng tôi có thể thu xếp để về thăm nhà.&lt;/p&gt;
+&lt;p&gt;Mùa hè năm nay cũng có một sự kiện khiến tôi không khỏi lo lắng. Trong
+một trận mưa rất lớn, nước đã ngập vào cả khu vực bãi đỗ xe của nhà
+tôi. May mắn là nước mới dâng đến phần gầm xe, chưa tràn vào bên trong
+nên không gây ra thiệt hại nghiêm trọng. Nhưng nhìn nước dâng lên ngay
+tại nhà mình, tôi mới thực sự cảm nhận được những rủi ro mà trước đây
+có lẽ chỉ thấy qua tin tức. Khi đã có nhà và xe riêng, những trận mưa
+lớn không còn đơn giản là chuyện thời tiết xấu hay bất tiện khi đi
+lại. Chúng có thể trở thành một mối lo thực sự về tài sản và sự an
+toàn của gia đình.&lt;/p&gt;
+&lt;p&gt;May mắn là lần này mọi chuyện vẫn ổn. Nhưng đó cũng là một trải nghiệm
+mà có lẽ tôi sẽ còn nhớ mỗi khi mùa mưa đến.&lt;/p&gt;
+&lt;h2 id="gap-lai-nhung-nguoi-ban-cu"&gt;&lt;a class="headerlink" href="#gap-lai-nhung-nguoi-ban-cu" title="Permanent link"&gt;
+&lt;svg fill="none" height="16" stroke="currentColor" viewbox="0 0 24 24" width="16" xmlns="http://www.w3.org/2000/svg"&gt;
+&lt;path d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"&gt;&lt;/path&gt;
+&lt;/svg&gt;
+&lt;/a&gt;Gặp lại những người bạn cũ&lt;/h2&gt;
+&lt;p&gt;Một trong những chuyện khiến tôi vui trong thời gian gần đây là có dịp
+gặp lại những người bạn từng học cùng đại học. Đã rất nhiều năm trôi
+qua kể từ thời còn ngồi trên ghế nhà trường, mỗi người sau khi tốt
+nghiệp đều đi theo một con đường riêng, có công việc, gia đình và cuộc
+sống của mình. Có những người đã rất lâu không gặp, thậm chí nếu không
+có dịp này, có lẽ cũng chẳng biết đến bao giờ mới có cơ hội ngồi lại
+với nhau.&lt;/p&gt;
+&lt;p&gt;Ngày còn đi học, chúng tôi có thể gặp nhau gần như mỗi ngày. Khi ấy,
+việc gặp gỡ bạn bè là một điều hết sức bình thường, chẳng ai nghĩ rằng
+sẽ có lúc chỉ để sắp xếp một buổi gặp mặt cũng trở nên khó khăn đến
+vậy. Nhưng khi đã đi làm, lập gia đình và có những trách nhiệm riêng,
+thời gian dành cho bạn bè ngày càng ít đi. Có những mối quan hệ không
+hẳn là phai nhạt, chỉ đơn giản là cuộc sống khiến mọi người dần ít
+liên lạc với nhau hơn.&lt;/p&gt;
+&lt;p&gt;Bây giờ gặp lại, ai cũng đã thay đổi ít nhiều. Chúng tôi không còn là
+những sinh viên ngày nào, với những dự định và mơ ước còn ở phía
+trước. Mỗi người đều đã trải qua những năm tháng của riêng mình, có
+những thành công, khó khăn và những câu chuyện mà người khác không thể
+biết hết. Nhưng điều đáng quý là sau từng ấy năm, chúng tôi vẫn có thể
+gặp lại nhau, cùng trò chuyện và nhớ về những ngày tháng cũ.&lt;/p&gt;
+&lt;p&gt;Có lẽ càng lớn tuổi, tôi càng cảm thấy những cuộc gặp gỡ như vậy có ý
+nghĩa. Không phải vì chúng mang lại điều gì đặc biệt, mà đơn giản là
+có những người đã từng xuất hiện trong một giai đoạn quan trọng của
+cuộc đời mình, và sau rất nhiều năm, chúng tôi vẫn còn cơ hội gặp lại
+nhau.&lt;/p&gt;
+&lt;p&gt;Thời gian đã đưa mỗi người đến một nơi khác nhau, nhưng ít nhất, những
+kỷ niệm chung vẫn còn đó.&lt;/p&gt;
+&lt;h2 id="nhung-nam-thang-a-qua"&gt;&lt;a class="headerlink" href="#nhung-nam-thang-a-qua" title="Permanent link"&gt;
+&lt;svg fill="none" height="16" stroke="currentColor" viewbox="0 0 24 24" width="16" xmlns="http://www.w3.org/2000/svg"&gt;
+&lt;path d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"&gt;&lt;/path&gt;
+&lt;/svg&gt;
+&lt;/a&gt;Những năm tháng đã qua&lt;/h2&gt;
+&lt;p&gt;Trong những lúc cảm thấy mông lung về công việc và tương lai, tôi
+thường bất chợt nhớ về những chuyện đã xảy ra từ rất lâu. Có lẽ khi
+không biết rõ điều gì đang chờ đợi mình ở phía trước, con người ta lại
+dễ tìm về những điều quen thuộc trong quá khứ.&lt;/p&gt;
+&lt;p&gt;Tôi nhớ lại những ngày còn tham gia các cộng đồng trên Internet, những
+diễn đàn, những cuộc thi lập trình và những người từng quen biết qua
+màn hình máy tính. Có những cộng đồng ngày xưa rất sôi nổi, nơi tôi
+từng dành hàng giờ mỗi ngày để đọc bài, thảo luận và tranh luận. Giờ
+đây, nhiều nơi đã không còn hoạt động, hoặc vẫn tồn tại nhưng không
+còn giống như trong ký ức.&lt;/p&gt;
+&lt;p&gt;Thỉnh thoảng, tôi lại tìm đọc những bài viết cũ, xem lại những cái tên
+quen thuộc và tự hỏi không biết những người ấy bây giờ đang làm gì. Có
+người có lẽ đã thành công trong sự nghiệp, có người đã chuyển sang một
+lĩnh vực hoàn toàn khác, cũng có những người mà tôi không còn biết bất
+cứ thông tin gì.&lt;/p&gt;
+&lt;p&gt;Điều khiến tôi bâng khuâng không chỉ là sự biến mất của những cộng
+đồng ấy, mà còn là cảm giác một phần tuổi trẻ của mình cũng đã nằm lại
+ở đó.&lt;/p&gt;
+&lt;p&gt;Ngày trước, tôi có thể dành rất nhiều thời gian cho một bài toán lập
+trình chỉ vì muốn giải được nó. Tôi có thể hào hứng trước một thuật
+toán mới, một cuộc thi mới hay một cuộc thảo luận thú vị. Những niềm
+vui ấy rất đơn giản, không gắn với thu nhập, chức danh hay những trách
+nhiệm trong cuộc sống.&lt;/p&gt;
+&lt;p&gt;Bây giờ, tôi vẫn thích lập trình, vẫn cảm thấy vui khi tìm được một
+lời giải hay hoặc giải quyết được một vấn đề khó. Nhưng cuộc sống đã
+có quá nhiều thứ phải quan tâm, và thời gian dành cho những sở thích
+ấy cũng không còn nhiều như trước.&lt;/p&gt;
+&lt;p&gt;Đôi khi tôi tự hỏi, nếu được quay lại những năm tháng ấy, liệu mình có
+lựa chọn khác đi không?&lt;/p&gt;
+&lt;p&gt;Có lẽ là không. Bởi chính những trải nghiệm đó đã góp phần tạo nên con
+người tôi ngày hôm nay. Nhưng tôi vẫn không tránh khỏi cảm giác tiếc
+nuối khi nhận ra rằng có những khoảng thời gian, một khi đã trôi qua,
+sẽ không bao giờ có thể tìm lại được.&lt;/p&gt;
+&lt;p&gt;Thời gian không chỉ làm thay đổi thế giới xung quanh, mà còn âm thầm
+thay đổi chính chúng ta. Có những điều ngày xưa tưởng như vô cùng quan
+trọng, bây giờ nhìn lại chỉ còn là một kỷ niệm. Ngược lại, có những
+khoảnh khắc rất bình thường mà khi ấy chúng ta không để ý, nhiều năm
+sau lại trở thành những điều đáng nhớ nhất.&lt;/p&gt;
+&lt;p&gt;Có lẽ càng lớn tuổi, con người ta càng dễ hoài niệm. Không hẳn vì quá
+khứ tốt đẹp hơn hiện tại, mà vì đó là nơi lưu giữ những phiên bản của
+chính mình mà chúng ta không còn có thể trở lại.&lt;/p&gt;
+&lt;p&gt;Dù vậy, có những điều thuộc về quá khứ mà đến bây giờ tôi vẫn có thể
+tìm lại được. Một trong số đó là niềm yêu thích lập trình thi đấu.&lt;/p&gt;
+&lt;p&gt;Năm nay, tôi dành nhiều thời gian cho lập trình thi đấu hơn hẳn những
+năm trước. Tôi đăng ký tài khoản Codeforces từ năm 2012, nhưng tính
+đến nay mới giải được tổng cộng 850 bài, trong đó riêng năm 2026 đã là
+682 bài. Nghĩa là hơn 80% số bài tôi từng giải trên nền tảng này tập
+trung vào đúng một năm vừa qua.&lt;/p&gt;
+&lt;p&gt;Không chỉ giải lại những bài toán có sẵn, tôi còn tích cực tham gia
+trực tiếp vào các cuộc thi, cạnh tranh với những người khác trong thời
+gian thực. Điều này cũng không dễ dàng lắm, bởi nhiều cuộc thi diễn ra
+vào lúc nửa đêm theo giờ Nhật Bản. Có những hôm, thay vì đi ngủ, tôi
+lại ngồi trước máy tính, cố gắng giải thêm một bài toán trước khi hết
+giờ.&lt;/p&gt;
+&lt;figure&gt;&lt;img alt="codeforces" decoding="async" height="270" loading="lazy" src="https://i.imgur.com/OTZVxtu.png" width="360"/&gt;&lt;/figure&gt;
+&lt;p&gt;Đã nhiều năm trôi qua kể từ thời còn say mê lập trình thi đấu, vậy mà
+cảm giác hồi hộp khi chờ kết quả chấm bài, niềm vui khi tìm ra lời
+giải hay sự tiếc nuối khi không kịp giải một bài toán vẫn gần như
+không thay đổi. Giữa những lo lắng về công việc, thu nhập và tương
+lai, việc ngồi giải những bài toán như vậy đôi khi lại mang đến cho
+tôi một niềm vui rất đơn giản, giống như những năm tháng trước đây.&lt;/p&gt;
+&lt;h2 id="nhung-ieu-con-dang-do"&gt;&lt;a class="headerlink" href="#nhung-ieu-con-dang-do" title="Permanent link"&gt;
+&lt;svg fill="none" height="16" stroke="currentColor" viewbox="0 0 24 24" width="16" xmlns="http://www.w3.org/2000/svg"&gt;
+&lt;path d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"&gt;&lt;/path&gt;
+&lt;/svg&gt;
+&lt;/a&gt;Những điều còn dang dở&lt;/h2&gt;
+&lt;p&gt;Nếu chỉ kể về những kinh nghiệm đã tích lũy, những công việc đã hoàn
+thành hay những niềm vui trong cuộc sống gia đình, có lẽ năm 2026 cũng
+không phải là một năm quá tệ. Nhưng tôi vẫn phải thừa nhận rằng có
+những điều quan trọng mà mình chưa làm được.&lt;/p&gt;
+&lt;p&gt;Điều khiến tôi bận tâm nhất vẫn là tương lai nghề nghiệp. Tôi đã từng
+hy vọng có thể cải thiện thu nhập và tìm được một hướng đi ổn định
+hơn, nhưng đến cuối năm, mọi thứ vẫn chưa có kết quả rõ ràng. Dù đã
+chủ động tìm kiếm cơ hội và hiểu rõ hơn điều mình mong muốn, tôi vẫn
+chưa biết khi nào mới có thể thực sự bắt đầu một chặng đường mới.&lt;/p&gt;
+&lt;p&gt;Tôi đã dành nhiều thời gian để tìm hiểu những cơ hội mới, nhưng cũng
+nhận ra rằng thị trường tuyển dụng không đơn giản như mình từng nghĩ.
+Kinh nghiệm nhiều năm không tự động bảo đảm một cơ hội tốt. Những
+chứng chỉ, công nghệ từng sử dụng hay những dự án đã tham gia chỉ là
+một phần của câu chuyện. Để được một công ty lựa chọn, còn cần rất
+nhiều yếu tố khác, từ khả năng giao tiếp, sự phù hợp với công việc cho
+đến kỳ vọng của những người phỏng vấn.&lt;/p&gt;
+&lt;p&gt;Tôi cũng nhận ra rằng bản thân vẫn có những hạn chế khó có thể khắc
+phục trong một sớm một chiều. Sau nhiều năm sống và làm việc tại Nhật,
+đôi khi tôi cảm thấy hơi thất vọng vì bản thân vẫn chưa thể sử dụng
+tiếng Nhật tự nhiên như mong muốn. Nhưng tôi cũng hiểu rằng việc cải
+thiện một kỹ năng cần thời gian và sự luyện tập thực tế, không thể chỉ
+dựa vào mong muốn mà thay đổi ngay được.&lt;/p&gt;
+&lt;p&gt;Tôi cũng chưa tìm được sự cân bằng như mong muốn giữa công việc, gia
+đình và những sở thích cá nhân. Có những ngày, sau khi hoàn thành công
+việc, tôi lại dành thời gian tìm hiểu các cơ hội tuyển dụng, chuẩn bị
+phỏng vấn hoặc học thêm những kiến thức mới. Đến khi có thời gian nghỉ
+ngơi, tôi thường không còn nhiều năng lượng để làm những việc khác.
+Những dự định như viết blog thường xuyên hơn, dành thêm thời gian cho
+những sở thích cũ hay đơn giản là nghỉ ngơi một cách thoải mái vẫn
+nhiều lần bị trì hoãn.&lt;/p&gt;
+&lt;p&gt;Đôi khi tôi có cảm giác mình đang liên tục chạy theo một mục tiêu nào
+đó. Khi đạt được một điều, lại xuất hiện một điều khác cần phải cố
+gắng. Những năm trước, tôi mong có công việc ổn định, có nhà riêng, có
+ô tô và một cuộc sống thuận tiện hơn cho gia đình. Bây giờ, khi đã có
+được phần lớn những điều ấy, tôi lại lo lắng về thu nhập, sự nghiệp và
+những thay đổi của ngành công nghệ trong tương lai.&lt;/p&gt;
+&lt;p&gt;Tôi không nghĩ những lo lắng ấy là vô lý. Khi đã có gia đình và những
+trách nhiệm tài chính dài hạn, việc suy nghĩ về tương lai là điều khó
+tránh khỏi. Nhưng đôi khi, tôi cũng tự hỏi liệu mình có đang dành quá
+nhiều thời gian để lo lắng về những điều chưa xảy ra, trong khi những
+năm tháng hiện tại cứ âm thầm trôi qua.&lt;/p&gt;
+&lt;p&gt;Nhìn lại cả năm, có lẽ điều khiến tôi tiếc nuối không hẳn là chưa đạt
+được một mục tiêu cụ thể nào đó. Tôi chỉ cảm thấy thời gian trôi quá
+nhanh, trong khi vẫn còn rất nhiều điều muốn làm mà chưa thể thực
+hiện.&lt;/p&gt;
+&lt;h2 id="buoc-sang-nam-2027"&gt;&lt;a class="headerlink" href="#buoc-sang-nam-2027" title="Permanent link"&gt;
+&lt;svg fill="none" height="16" stroke="currentColor" viewbox="0 0 24 24" width="16" xmlns="http://www.w3.org/2000/svg"&gt;
+&lt;path d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"&gt;&lt;/path&gt;
+&lt;/svg&gt;
+&lt;/a&gt;Bước sang năm 2027&lt;/h2&gt;
+&lt;p&gt;Tôi không biết năm 2027 sẽ mang đến những gì.&lt;/p&gt;
+&lt;p&gt;Có thể tôi sẽ tìm được một công việc mới phù hợp hơn với định hướng
+của mình. Cũng có thể tôi sẽ tiếp tục làm công việc hiện tại thêm một
+thời gian nữa. Ngành công nghệ chắc chắn sẽ còn thay đổi, AI sẽ tiếp
+tục phát triển và những kỹ năng mà hôm nay chúng ta xem là quan trọng
+có thể sẽ cần được nhìn nhận lại trong tương lai.&lt;/p&gt;
+&lt;p&gt;Tôi vẫn muốn tiếp tục tìm kiếm một môi trường nơi mình có thể phát huy
+những kinh nghiệm đã tích lũy, được trực tiếp xây dựng sản phẩm và có
+cơ hội phát triển lâu dài. Tôi cũng muốn cải thiện khả năng giao tiếp,
+không chỉ về ngôn ngữ mà còn ở cách trình bày suy nghĩ, giải thích vấn
+đề và chia sẻ những kinh nghiệm của bản thân. Sau những trải nghiệm
+trong năm nay, tôi hiểu rằng đây là những điều mình thực sự cần cải
+thiện, dù có chuyển việc hay không.&lt;/p&gt;
+&lt;p&gt;Về cuộc sống, tôi hy vọng gia đình sẽ tiếp tục mạnh khỏe và bình an.
+Tôi mong con gái sẽ tiếp tục học tập tốt, có những người bạn thân
+thiết và vẫn tìm thấy niềm vui với piano. Tôi cũng hy vọng gia đình có
+thể sắp xếp một chuyến về Việt Nam sau hai năm xa quê, được gặp lại
+người thân và những người bạn cũ.&lt;/p&gt;
+&lt;p&gt;Tôi muốn dành nhiều thời gian hơn cho gia đình và cho chính mình. Có
+thể là những chuyến đi chơi ngắn ngày, những buổi tối không phải suy
+nghĩ về công việc, hay đơn giản là có thời gian ngồi giải một bài toán
+lập trình, đọc lại một bài viết cũ và viết thêm đôi dòng lên blog.
+Những điều ấy không phải là mục tiêu gì lớn lao, nhưng tôi không muốn
+vì quá mải mê với những kế hoạch tương lai mà tiếp tục bỏ lỡ chúng.&lt;/p&gt;
+&lt;p&gt;Năm ngoái, tôi đã viết rằng mình mong năm 2026 sẽ là một năm vững vàng
+hơn, chủ động hơn và hạnh phúc hơn. Bây giờ nhìn lại, tôi nghĩ mình đã
+chủ động hơn thật, nhưng chưa chắc đã vững vàng hơn. Những bất an vẫn
+còn đó, chỉ là tôi đã hiểu rõ hơn nguyên nhân của chúng và biết mình
+cần phải làm gì.&lt;/p&gt;
+&lt;p&gt;Tôi không muốn kết thúc bài viết này bằng những lời khẳng định rằng
+mọi khó khăn rồi sẽ được đền đáp, hay chỉ cần cố gắng thì chắc chắn sẽ
+thành công. Sau nhiều năm đi làm và trải qua không ít thay đổi, tôi
+hiểu rằng cuộc sống không phải lúc nào cũng vận hành theo cách ấy. Có
+những nỗ lực không mang lại kết quả như mong đợi, có những cơ hội trôi
+qua mà chúng ta không thể nắm bắt, và có những quyết định chỉ nhiều
+năm sau mới biết được là đúng hay sai.&lt;/p&gt;
+&lt;p&gt;Nhưng nhìn lại năm 2026, tôi cũng thấy mình đã có không ít điều đáng
+trân trọng. Tôi vẫn có công việc để làm, vẫn được tiếp xúc với những
+công nghệ mới và tiếp tục phát triển những kỹ năng đã gắn bó với mình
+trong nhiều năm. Gia đình vẫn bình an, con gái lớn lên khỏe mạnh và
+học tập tốt. Chúng tôi đã có những chuyến đi vui vẻ, những kỷ niệm
+mới, và tôi cũng có dịp gặp lại những người bạn đã xa cách từ lâu.&lt;/p&gt;
+&lt;p&gt;Có lẽ một năm không nhất thiết phải được đánh giá bằng việc mình đã
+đạt được bao nhiêu mục tiêu. Đôi khi, những điều đáng nhớ nhất lại là
+những chuyện rất bình thường mà khi đang trải qua, chúng ta không nghĩ
+rằng sau này mình sẽ nhớ đến.&lt;/p&gt;
+&lt;p&gt;Một năm nữa lại sắp qua đi. Tôi không biết mình sẽ nghĩ gì khi đọc lại
+những dòng này vào cuối năm 2027. Có thể tôi sẽ mỉm cười vì những nỗi
+lo hôm nay cuối cùng đã được giải quyết. Cũng có thể tôi sẽ nhận ra
+rằng mình lại đang đối diện với những vấn đề hoàn toàn mới.&lt;/p&gt;
+&lt;p&gt;Dù thế nào, tôi vẫn muốn ghi lại những gì đã trải qua, để sau này khi
+nhìn lại, tôi có thể nhớ rằng mình đã từng sống, từng suy nghĩ, từng
+lo lắng và từng cố gắng như thế nào trong những năm tháng này.&lt;/p&gt;
+&lt;p&gt;Tạm biệt năm 2026, một năm với rất nhiều suy nghĩ và những câu chuyện
+vẫn còn dang dở.&lt;/p&gt;
+&lt;p&gt;Hy vọng năm 2027 sẽ nhẹ nhàng hơn một chút.&lt;/p&gt;</content><category term="Cuộc sống"/><category term="year"/><category term="year end"/><category term="review"/></entry><entry><title>Segment Tree: Cấu trúc dữ liệu khiến tôi mất rất lâu mới dám học</title><link href="https://manhhomienbienthuy.github.io/2026/11/20/segment-tree-cau-truc-du-lieu-khien-toi-mat-rat-lau-moi-dam-hoc.html" rel="alternate"/><published>2026-11-20T19:43:25+09:00</published><updated>2026-12-18T00:27:06+00:00</updated><author><name>manhhomienbienthuy</name></author><id>tag:manhhomienbienthuy.github.io,2026-11-20:/2026/11/20/segment-tree-cau-truc-du-lieu-khien-toi-mat-rat-lau-moi-dam-hoc.html</id><summary type="html">Nếu phải chọn một cấu trúc dữ liệu khiến tôi trì hoãn việc học lâu nhất trong những năm làm quen với competitive programming, có lẽ tôi sẽ chọn Segment Tree. Tôi đã nghe nhắc đến nó không biết bao nhiêu lần trong editorial, trong các buổi thảo luận thuật […]</summary><content type="html">&lt;p&gt;Nếu phải chọn một cấu trúc dữ liệu khiến tôi trì hoãn việc học lâu
 nhất trong những năm làm quen với competitive programming, có lẽ tôi
 sẽ chọn Segment Tree. Tôi đã nghe nhắc đến nó không biết bao nhiêu lần
 trong editorial, trong các buổi thảo luận thuật toán, hay trong những
@@ -40130,195 +40654,4 @@ dùng gặp phải thiên la địa võng đủ các thủ đoạn để thu th�
 &lt;p&gt;Nhưng có một điều chắc chắn: một khi bạn hiểu rõ tầm quan trọng của
 việc bảo vệ thông tin cá nhân và tìm mọi cách để bảo vệ nó, thì thiệt
 hại sẽ được giảm đi đáng kể.  Nhưng sự cố, nếu xảy ra, cũng chỉ ảnh
-hưởng ở mức độ nhỏ mà thôi.&lt;/p&gt;</content><category term="Tổng hợp"/><category term="data"/><category term="privacy"/><category term="tracking"/><category term="internet"/></entry><entry><title>P vs. NP và chuyện bảo mật</title><link href="https://manhhomienbienthuy.github.io/2018/10/20/p-vs-np-va-chuyen-bao-mat.html" rel="alternate"/><published>2018-10-20T03:00:00+00:00</published><updated>2025-06-05T09:22:54+00:00</updated><author><name>manhhomienbienthuy</name></author><id>tag:manhhomienbienthuy.github.io,2018-10-20:/2018/10/20/p-vs-np-va-chuyen-bao-mat.html</id><summary type="html">Nhiều người nó “P vs. NP” là vấn đề lý thuyết quan trọng nhất của đời đại. Trong bài viết này, chúng ta sẽ tìm hiểu nó là thế nào, quan trọng ra sao, cũng như vai trò quan trọng của nó trong một lĩnh vực cũng rất quan trọng […]</summary><content type="html">&lt;p&gt;Nhiều người nó “P vs. NP” là vấn đề lý thuyết &lt;strong&gt;quan trọng nhất&lt;/strong&gt; của
-đời đại.  Trong bài viết này, chúng ta sẽ tìm hiểu nó là thế nào, quan
-trọng ra sao, cũng như vai trò quan trọng của nó trong một lĩnh vực
-cũng rất quan trọng hiện nay: bảo mật.&lt;/p&gt;
-&lt;div class="toc"&gt;&lt;span class="toctitle"&gt;Mục lục&lt;/span&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="#p-vs-np"&gt;P vs. NP&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="#p-vs-np-va-van-e-bao-mat"&gt;P vs. NP và vấn đề bảo mật&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="#neu-p-np-thi-muc-o-an-toan-se-kem-en-muc-nao"&gt;Nếu P = NP thì mức độ an toàn sẽ kém đến mức nào?&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/div&gt;
-&lt;h2 id="p-vs-np"&gt;&lt;a class="headerlink" href="#p-vs-np" title="Permanent link"&gt;
-&lt;svg fill="none" height="16" stroke="currentColor" viewbox="0 0 24 24" width="16" xmlns="http://www.w3.org/2000/svg"&gt;
-&lt;path d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"&gt;&lt;/path&gt;
-&lt;/svg&gt;
-&lt;/a&gt;P vs. NP&lt;/h2&gt;
-&lt;p&gt;P vs. NP (có thể được viết là &lt;code&gt;P \= NP&lt;/code&gt;) là một bài toán chưa được
-giải trong toán học cũng như khoa học máy tính.  Đây là một trong &lt;a href="https://www.claymath.org/millennium-problems" rel="noopener noreferrer" target="_blank"&gt;7
-bài toán thiên niên kỷ&lt;/a&gt;
-được viện toán học Clay chọn ra.  Bất cứ bài toán nào trong số 7 bài
-toán này đều có giải thưởng $1,000,000 cho người đầu tiên giải được.&lt;/p&gt;
-&lt;p&gt;Bài toán P vs. NP (Polynomial versus Nondeterministic Polynomial) là
-một bài toán được đưa ra bởi &lt;a href="https://www.cs.toronto.edu/~sacook/homepage/1971.pdf" rel="noopener noreferrer" target="_blank"&gt;Leonid Levin và Stephen
-Cook&lt;/a&gt; vào
-năm 1971.  Nói một cách đơn giản, bài toán này là câu hỏi: với bất cứ
-vấn đề nào mà lời giải của nó được kiểm chứng một cách nhanh chóng,
-liệu chúng ta có thể tìm ra lời giải đó một cách nhanh chóng được hay
-không?&lt;/p&gt;
-&lt;p&gt;“Nhanh chóng” ở đây được hiểu là có thể hoàn thành trong thời gian đa
-thức.  Thời gian đa thức cũng là một khái niệm phức tạp của toán học
-và khoa học máy tính, có liên quan đến độ phức tạp của thuật toán.
-Một thuật toán được gọi là hoàn thành trong thời gian đa thức, nếu số
-bước thực thi của thuật toán đó cho tới khi tìm ra lời giải là
-&lt;code&gt;O(n^k)&lt;/code&gt; với &lt;code&gt;k &amp;gt; 0&lt;/code&gt;, trong đó &lt;code&gt;n&lt;/code&gt; là độ phức tạp của đề bài.&lt;/p&gt;
-&lt;p&gt;Các phép toán cơ bản cộng trừ nhân chia, luỹ thừa, logarithm đều được
-thực hiện trong thời gian đa thức.  Những thuật toán thực thi trong
-thời gian đa thức được coi là thực thi nhanh chóng, vì khi độ phức tạp
-đầu vào tăng lên, thời gian để tìm ra lời giải cũng tăng lên, nhưng
-tăng từ từ.&lt;/p&gt;
-&lt;p&gt;Ngược lại, một số thuật toán không hoàn thành trong thời gian đa thức
-là hoàn thành chậm.  Ví dụ một thuật toán hoàn thành trong thời gian
-hàm mũ chẳng hạn &lt;code&gt;O(3^n)&lt;/code&gt;, thì khi đầu vào phức tạp hơn, thời gian để
-tìm ra lời giải sẽ tăng rất nhanh.  Với trường hợp trên, nếu &lt;code&gt;n&lt;/code&gt; tăng
-gấp đôi thì thời gian sẽ tăng gấp 9 lần, nếu &lt;code&gt;n&lt;/code&gt; tăng gấp 4 thì thời
-gian sẽ tăng gấp 81 lần, &lt;code&gt;n&lt;/code&gt; tăng gấp 8 thì thời gian sẽ tăng gấp 6561
-lần, v.v…  Một tốc độ tăng rất khủng khiếp.&lt;/p&gt;
-&lt;p&gt;Quay trở lại với bài toán P vs. NP.  &lt;code&gt;P&lt;/code&gt; là tập hợp các bài toán mà
-lời giải của nó có thể được tìm ra trong thời gian đa thức, còn &lt;code&gt;NP&lt;/code&gt;
-là tập hợp các bài toán mà lời giải có thể được kiểm tra trong thời
-gian đa thức.&lt;/p&gt;
-&lt;p&gt;Xét một ví dụ về bài toán &lt;code&gt;NP&lt;/code&gt; như sau:&lt;/p&gt;
-&lt;p&gt;Cho một tập hợp các số nguyên, yêu cầu tìm ra một tập con khác rỗng có
-tổng bằng &lt;code&gt;0&lt;/code&gt;.  Ví dụ với đầu vào là &lt;code&gt;{-2, -3, 14, 15, 7, -10}&lt;/code&gt; chúng
-ta có một lời giải là &lt;code&gt;{-2, -3, -10, 15}&lt;/code&gt;.  Đây là một bài toán mà lời
-giải của nó rất dễ kiểm chứng (chỉ cần cộng các số đó lại với nhau),
-nhưng lời giải đó lại không dễ dàng tìm ra được.  Ít nhất là hiện nay
-chưa có một thuật toán nào có thể tìm ra lời giải bài toán này trong
-thời gian đa thức.  Thuật toán đơn giản nhất để tìm ra lời giải là thử
-tất cả các tập con của đầu vào, nhưng thuật toán này có thời gian hoàn
-thành là hàm mũ.&lt;/p&gt;
-&lt;p&gt;Câu hỏi đặt ra liệu có tồn tại một thuật toán tìm ra lời giải bài toán
-này trong thời gian đa thức hay không?  Đó cũng là vấn đề lớn nhất của
-bài toán P vs. NP, mối quan hệ của &lt;code&gt;P&lt;/code&gt; và &lt;code&gt;NP&lt;/code&gt; thực sự là gì.  Đương
-nhiên là &lt;code&gt;P&lt;/code&gt; và &lt;code&gt;NP&lt;/code&gt; có giao nhau, tức là có những bài toán vừa nhanh
-chóng kiểm chứng được lời giải, vừa nhanh chóng tìm ra được lời giải
-đó.&lt;/p&gt;
-&lt;p&gt;Nếu &lt;code&gt;P = NP&lt;/code&gt; có nghĩa là tất cả các bài toán trong &lt;code&gt;NP&lt;/code&gt;, bao gồm bài
-toán tổng tập con ở trên, đều có thể được giải trong thời gian đa thức
-(dù chưa tìm ra thuật toán nhưng về lý thuyết là có tồn tại).  Nếu &lt;code&gt;P
-≠ NP&lt;/code&gt; thì nhiều bài toán trong &lt;code&gt;NP&lt;/code&gt;, dù lời giải rất dễ kiểm chứng thì
-có nhiều bài toán trong &lt;code&gt;NP&lt;/code&gt; có lời giải có thể kiểm chứng được trong
-thời gian đa thức nhưng không thể tìm ra một lời giải như vậy trong
-thời gian đa thức.&lt;/p&gt;
-&lt;p&gt;Mối quan hệ của &lt;code&gt;P&lt;/code&gt; và &lt;code&gt;NP&lt;/code&gt; đã được đặt ra bởi &lt;a href="https://rjlipton.wordpress.com/the-gdel-letter/" rel="noopener noreferrer" target="_blank"&gt;Godel vào năm
-1956&lt;/a&gt; trong một bức
-thư gửi Von Neumann.  Nhưng bài toán mới được chú ý vào năm 1971, khi
-Cook và Levin chứng minh được rằng, trong &lt;code&gt;NP&lt;/code&gt; có những bài toán gọi
-là NP-complete (bài toán NP đầy đủ).  Đây là bài toán khó nhất trong
-số các bài toán &lt;code&gt;NP&lt;/code&gt;, mọi bài toán khác thuộc &lt;code&gt;NP&lt;/code&gt; đều có thể đưa về
-bài toán NP-complete trong thời gian đa thức.&lt;/p&gt;
-&lt;p&gt;Chỉ cần một bài toán NP-complete có thể giải được trong thời gian đa
-thức, thì mọi bài toán &lt;code&gt;NP&lt;/code&gt; cũng sẽ giải được trong thời gian đa thức,
-khi đó &lt;code&gt;P = NP&lt;/code&gt;.  Nhưng đáng tiếc, hiện nay thuật toán để giải các bài
-toán này vẫn chưa có (và cũng chưa biết là nó có tồn tại hay không).&lt;/p&gt;
-&lt;p&gt;Vì vậy, hiện tại, bài toán P vs. NP có thể có những hướng sau:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;code&gt;P = NP&lt;/code&gt; và một lúc nào đó sẽ có người chứng minh điều này.&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;P ≠ NP&lt;/code&gt; và một lúc nào đó sẽ có người chứng minh điều này.&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;P ≠ NP&lt;/code&gt; nhưng sẽ không bao giờ có ai chứng minh được (hình dung
-  rằng bài toán chứng minh &lt;code&gt;P ≠ NP&lt;/code&gt; cũng là một bài toán NP, nếu có
-  lời giải thì có thể kiểm chứng nhanh chóng, nhưng tìm ra lời giải
-  thì đời này qua đời khác).&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;P = NP&lt;/code&gt; nhưng sẽ không bao giờ có người chứng minh được điều này.&lt;/li&gt;
-&lt;li&gt;Vấn đề P vs. NP sẽ mãi mãi không có lời giải, tức là không thể chứng
-  minh được mối quan hệ giữa hai tập hợp này.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="p-vs-np-va-van-e-bao-mat"&gt;&lt;a class="headerlink" href="#p-vs-np-va-van-e-bao-mat" title="Permanent link"&gt;
-&lt;svg fill="none" height="16" stroke="currentColor" viewbox="0 0 24 24" width="16" xmlns="http://www.w3.org/2000/svg"&gt;
-&lt;path d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"&gt;&lt;/path&gt;
-&lt;/svg&gt;
-&lt;/a&gt;P vs. NP và vấn đề bảo mật&lt;/h2&gt;
-&lt;p&gt;Vậy bài toán thiên niên kỷ P vs. NP có liên quan gì đến bảo mật.  Mối
-liên quan ở đây là cực kỳ mật thiết.&lt;/p&gt;
-&lt;p&gt;Mọi vấn đề bảo mật hiện nay đều liên quan đến mã hoá.  Và các hệ mã
-hoá hiện này đều được xây dựng dựa trên &lt;strong&gt;niềm tin&lt;/strong&gt; rằng &lt;code&gt;P ≠ NP&lt;/code&gt;.
-Niềm tin này cũng giống như toàn bộ các kiến thức hình học đều dựa
-trên niềm tin vào tiên đề Euclid vậy.  Thậm chí niềm tin vào tiên đề
-Euclid có phần mù quáng hơn do nó đã được chứng minh là không thể
-chứng minh được.&lt;/p&gt;
-&lt;p&gt;Trong khi &lt;code&gt;P ≠ NP&lt;/code&gt; là một điều chưa được chứng minh, nhưng cũng chưa
-bị phủ nhận.  Các bài toán &lt;code&gt;NP&lt;/code&gt; hiện nay đều yêu cầu một thuật toán
-phức tạp để tìm ra lời giải, có những bài toán phải mất hàng tỉ năm
-mới tìm ra được lời giải.&lt;/p&gt;
-&lt;p&gt;Một ví dụ cụ thể chính là &lt;a href="https://manhhomienbienthuy.github.io/2017/02/20/he-ma-hoa-rsa-va-chu-ky-so.html" rel="noopener noreferrer" target="_blank"&gt;hệ mã hoá
-RSA&lt;/a&gt;.  Mức độ bảo
-mật của hệ mã hoá này phụ thuộc vào độ khó của bài toán: phân tích một
-số nguyên thành các nhân tử.  Đây là một bài toán &lt;code&gt;NP&lt;/code&gt; do kết quả của
-nó rất dễ dàng để kiểm chứng (nhân các nhân tử lại với nhau), nhưng
-việc tìm ra các nhân tử đó không hề dễ dàng một chút nào.&lt;/p&gt;
-&lt;p&gt;Về mặt thực tiễn, hiện tại chưa có một thuật toán hiệu quả nào có thể
-phân tích mọi số nguyên thành nhân tử trong thời gian đa thức.  Về mặt
-lý thuyết, một thuật toán như vậy chưa được chứng minh là có tồn tại
-hay không.  Và niềm tin rằng nó không tồn tại chính là cơ sở để tin
-rằng, hệ mã hoá RSA vẫn an toàn.&lt;/p&gt;
-&lt;p&gt;Vào thời điểm hiện tại, mọi cố gắng để giải bài toán này cũng chưa có
-một kết quả khả quan.  Một nỗ lực của nhóm &lt;a href="https://eprint.iacr.org/2010/006.pdf" rel="noopener noreferrer" target="_blank"&gt;các nhà khoa học vào năm
-2009&lt;/a&gt;, nhằm phân tích thành nhân
-tử một số của 232 chữ số (số RSA-768) cũng mất tới hai năm dù đã sử
-dụng hàng trăm máy tính.  Một số RSA-1024 được dự đoán sẽ mất hàng
-nghìn năm để phân tích.  Nhiều hệ thống hiện này còn sử dụng RSA-2048
-trong mã hoá, khiến nó gần như không thể bị phá vỡ với công nghệ hiện
-tại.&lt;/p&gt;
-&lt;p&gt;Không chỉ riêng RSA, hầu như mọi hệ mã hoá đều đang an toàn bởi “niềm
-tin” rằng &lt;code&gt;P ≠ NP&lt;/code&gt;, tức là phải mất nhiều năm để giải mã, nếu dùng một
-khoá đủ mạnh.  Thế nhưng nếu chứng minh được &lt;code&gt;P = NP&lt;/code&gt; thì mọi thứ sẽ
-sụp đổ, nhưng thứ được tin là an toàn, sẽ không còn an toàn nữa.&lt;/p&gt;
-&lt;p&gt;Không chỉ có các hệ mã hóa mất an toàn, rất nhiều khía cạnh của công
-nghệ hiện đại cũng sụp đổ.  Bitcoin, Etherium, blockchain, những công
-nghệ rất hot hiện nay cũng sẽ sụp đổ nếu &lt;code&gt;P = NP&lt;/code&gt;.&lt;/p&gt;
-&lt;h2 id="neu-p-np-thi-muc-o-an-toan-se-kem-en-muc-nao"&gt;&lt;a class="headerlink" href="#neu-p-np-thi-muc-o-an-toan-se-kem-en-muc-nao" title="Permanent link"&gt;
-&lt;svg fill="none" height="16" stroke="currentColor" viewbox="0 0 24 24" width="16" xmlns="http://www.w3.org/2000/svg"&gt;
-&lt;path d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"&gt;&lt;/path&gt;
-&lt;/svg&gt;
-&lt;/a&gt;Nếu &lt;code&gt;P = NP&lt;/code&gt; thì mức độ an toàn sẽ kém đến mức nào?&lt;/h2&gt;
-&lt;p&gt;Thật may mắn là dù chứng minh được &lt;code&gt;P = NP&lt;/code&gt; thì mọi thứ cũng không đến
-nổi quá tệ.  Như đã nói ở trên, “nhanh chóng” hay “thời gian đa thức”
-là những khái niệm phức tạp trong toán học.  Nếu một nhà toán học nói
-rằng, hệ mã hoá RSA có thể được phá vỡ một cách nhanh chóng, thì nhiều
-khi trong thực tế, việc đó cũng không “nhanh” lắm.&lt;/p&gt;
-&lt;p&gt;Mọi thứ còn phụ thuộc vào thuật toán được dùng để giải các bài toán
-&lt;code&gt;NP&lt;/code&gt; nữa.  Nếu trong trường hợp, một thuật toán giải các bài toán
-NP-complete với thời gian &lt;code&gt;O(n ^ 4)&lt;/code&gt; thì đó không phải là thời gian
-quá lớn.  Điều này sẽ khiến các hệ mã hoá hiện tại, kể cả loại đối
-xứng hay loại public key, đều không còn an toàn nữa.  Trong lúc này,
-chỉ còn các hệ mã hoá đã được chứng minh là an toàn như one-time pad
-hay phương thức xác thực &lt;a href="https://eprint.iacr.org/2013/126.pdf" rel="noopener noreferrer" target="_blank"&gt;kiểu
-Carter-Wegan&lt;/a&gt;, là còn có thể bảo
-vệ được chúng ta.&lt;/p&gt;
-&lt;p&gt;Khi đó, các hệ mã hoá cũ không còn an toàn nữa, nhân loại phải tiếp
-tục thiết kế các hệ mã hoá mới an toàn hơn.  Sẽ mất một vài năm để
-chúng ta chuyển qua các hệ mã hoá mới.  Thế nhưng ngay cả những hệ mã
-hoá mới này cũng chưa chắc đã an toàn, bởi mọi bài toán có thể nhanh
-chóng kiểm chứng được lời giải, thì có thể nhanh chóng tìm ra lời giải
-đó.&lt;/p&gt;
-&lt;p&gt;Nếu hôm nay có một hệ mã hoá phải mất nhiều hơn &lt;code&gt;O(n ^ 4)&lt;/code&gt; thời gian
-để giải, thì trong lúc nhân loại chưa kịp chuyển qua hệ mã hoá mới,
-rất có thể một thuật toán tối ưu hơn đã được đưa ra.  Trong trường hợp
-này, mọi thứ cần phải được thiết kế lại, chứ không riêng gì việc mã
-hoá.  Đó thực sự là một thảm hoạ.&lt;/p&gt;
-&lt;p&gt;Thế nhưng, nếu may mắn hơn, thuật toán để giải các bài toán
-NP-complete phải mất &lt;code&gt;O(n ^ 100)&lt;/code&gt; thời gian để giải, thì tương lai
-cũng không quá khó khăn.  Vì luỹ thừa 100 là một số khá lớn, chúng ta
-có thể tạm thời tăng mức độ bảo mật lên bằng cách tăng độ lớn của các
-khoá.  Vì vậy, dù đã được chứng minh là kém an toàn, nhưng trong tương
-lai gần, chúng ta vẫn được bảo vệ.&lt;/p&gt;
-&lt;p&gt;Thế nhưng, cũng không nên hy vọng quá, bởi nhân tài thế giới nhiều vô
-cùng.  Biết đâu sau một hoặc hai năm, có một thiên tài nào đó tối ưu
-hoá thuật toán đó về thời gian &lt;code&gt;O(n ^ 10)&lt;/code&gt; hay thậm chí &lt;code&gt;O(n ^ 4)&lt;/code&gt; để
-giải các bài toán NP-complete.  Vâng, dù không có tác động ngay lập
-tức, nhưng việc chứng minh &lt;code&gt;P = NP&lt;/code&gt; cũng có những ảnh hưởng rất đáng
-sợ.&lt;/p&gt;
-&lt;p&gt;May mắn nhất đối với chúng ta, là trường hợp có người chứng minh được
-&lt;code&gt;P = NP&lt;/code&gt; nhưng không hề tìm ra được thuật toán nào để giải các bài
-toán &lt;code&gt;NP&lt;/code&gt; trong thực tế, hoặc ít nhất là nó đủ nhanh trong thực tế.
-Khi dó chúng ta sẽ ở trong một tình trạng tương đối hỗn loạn khi lý
-thuyết thì bảo “có” nhưng thực tế thì lại nó “không”.&lt;/p&gt;
-&lt;p&gt;Tất cả những điều trên sẽ không thể xảy ra trong tương lai gần, vì bài
-toán thiên niên kỷ đâu có dễ giải đến thế.  Vì vậy, nếu bạn đang tự
-hỏi mình nên làm thế nào để bảo vệ mình nếu có ai đó chứng minh được
-&lt;code&gt;P = NP&lt;/code&gt;.  Câu trả lời là đừng bận tâm đến nó, trước mắt, chúng ta có
-nhiều mối quan tâm thực tế hơn, như tình trạng theo dõi người dùng,
-cracker tấn công hệ thống đánh cắp thông tin, thông tin cá nhân bị rao
-bán tràn lan trên chợ đen, v.v…&lt;/p&gt;</content><category term="Tổng hợp"/><category term="Mathematics"/><category term="P"/><category term="NP"/><category term="Security"/></entry></feed>
+hưởng ở mức độ nhỏ mà thôi.&lt;/p&gt;</content><category term="Tổng hợp"/><category term="data"/><category term="privacy"/><category term="tracking"/><category term="internet"/></entry></feed>
